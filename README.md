@@ -92,8 +92,8 @@ The project was tested by uploading multiple announcement images, confirming tha
 
 ## Team Members
 
-Add both project members' names here.
+Nikolas Napierkowski and James Stitt
 
 ## Project Status
 
-Add your actual completion status and the date of your final demonstration.
+Completed and Ready for Submission as of Monday, December 7, 2026 at 2;27 PM.
